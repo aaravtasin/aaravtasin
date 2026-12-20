@@ -1,4 +1,4 @@
-# ⚡ 𝑨𝒂𝒓𝒂𝒗 𝑻𝒂𝒔𝒊𝒏 (々) ⚡
+#  𝑨𝒂𝒓𝒂𝒗 𝑻𝒂𝒔𝒊𝒏 々 (❤️‍🩹)
 <p align="center">
 🦋 Have faith in Allah, be patient — what you are seeking will surely come to you.
 </p>
