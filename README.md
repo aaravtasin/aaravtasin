@@ -1,3 +1,8 @@
+# ⚡ 𝑨𝒂𝒓𝒂𝒗 𝑻𝒂𝒔𝒊𝒏 (々) ⚡
+
+<p align="center">
+🦋 Have faith in Allah, be patient — what you are seeking will surely come to you.
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=48&duration=2500&pause=700&color=A855F7&center=true&vCenter=true&width=800&repeat=true&lines=𝐈+𝐀𝐌+𝐁𝐑𝐎𝐊𝐄𝐍;+𝐀𝐚𝐫𝐚𝐯+𝐓𝐚𝐬𝐢𝐧+々" />
 </p>
