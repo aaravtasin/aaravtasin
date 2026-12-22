@@ -66,3 +66,11 @@
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=aaravtasin&label=Profile%20Views&color=4c1d95&labelColor=0f172a&style=for-the-badge"/>
 </p>
+<!-- GOJO PURPLE AURA ANIMATION -->
+<p align="center">
+  <img
+    src="./gojo-cosmic-purple-aura.gif"
+    width="100%"
+    alt="Gojo Satoru Purple Cosmic Aura"
+  />
+</p>
