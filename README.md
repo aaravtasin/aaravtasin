@@ -66,5 +66,5 @@
 
 </p>
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Aarav-7x&label=Profile%20View&color=4c1d95&labelColor=0f172a&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Aarav-Tasin&label=Profile%20View&color=4c1d95&labelColor=0f172a&style=for-the-badge"/>
 </p>
