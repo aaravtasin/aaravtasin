@@ -64,9 +64,5 @@
 </p>
 <!-- SASUKE PURPLE AURA ANIMATION -->
 <p align="center">
-  <img
-    src="./sasuke.gif"
-    width="100%"
-    alt="Sasuke Purple Cosmic Aura"
-  />
+  <img src="./sasuke.gif" width="100%" alt="Sasuke Purple Aura"/>
 </p>
