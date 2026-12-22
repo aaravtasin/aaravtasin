@@ -66,10 +66,3 @@
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=aaravtasin&label=Profile%20Views&color=4c1d95&labelColor=0f172a&style=for-the-badge"/>
 </p>
-from PIL import Image, ImageEnhance, ImageFilter
-from pathlib import Path
-import math
-
-src = Path("/mnt/data/a_dramatic_anime_style_purple_aura_scene_in_the_sa.png")
-base = Image.open(src).convert("RGB")
-w, h = base.size
