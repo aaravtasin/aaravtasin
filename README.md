@@ -66,3 +66,7 @@
 <p align="center">
   <img src="./sasuke.gif" width="100%" alt="Sasuke Purple Aura"/>
 </p>
+
+<p align="center">
+  <img src="./gojo.gif" width="100%" alt="Gojo Satoru Animation"/>
+</p>
