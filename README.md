@@ -73,31 +73,3 @@ import math
 src = Path("/mnt/data/a_dramatic_anime_style_purple_aura_scene_in_the_sa.png")
 base = Image.open(src).convert("RGB")
 w, h = base.size
-
-frames = []
-for i in range(12):
-    phase = 2 * math.pi * i / 12
-    # Subtle pulsing glow while keeping the character and composition stable.
-    glow = 1.0 + 0.10 * (0.5 + 0.5 * math.sin(phase))
-    frame = ImageEnhance.Brightness(base).enhance(glow)
-    frame = ImageEnhance.Color(frame).enhance(1.0 + 0.08 * math.sin(phase + 0.5))
-
-    # Add a soft, moving violet energy shimmer near the outer aura.
-    overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    from PIL import ImageDraw
-    draw = ImageDraw.Draw(overlay)
-    for j in range(18):
-        x = int((j * 137 + i * 41) % w)
-        y = int((j * 83 + i * 29) % h)
-        radius = 2 + (j % 4)
-        alpha = int(70 + 70 * (0.5 + 0.5 * math.sin(phase + j)))
-        draw.ellipse((x-radius, y-radius, x+radius, y+radius),
-                     fill=(177, 65, 255, alpha))
-    overlay = overlay.filter(ImageFilter.GaussianBlur(5))
-    frame = Image.alpha_composite(frame.convert("RGBA"), overlay).convert("RGB")
-    frames.append(frame)
-
-out = Path("/mnt/data/gojo-cosmic-purple-aura.gif")
-frames[0].save(out, save_all=True, append_images=frames[1:],
-               duration=110, loop=0, optimize=True)
-print(f"Created animated GIF: {out} ({out.stat().st_size:,} bytes)")
