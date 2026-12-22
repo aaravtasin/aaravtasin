@@ -53,3 +53,16 @@
 <img src="https://img.shields.io/badge/CSS3-7b2cbf?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailwind-5a189a?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 </p>
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aaravtasin&show_icons=true&theme=midnight-purple&hide_border=true&title_color=9d4edd&icon_color=7b2cbf&text_color=c77dff&bg_color=0d1117"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aaravtasin&theme=midnight-purple&hide_border=true&ring=9d4edd&fire=7b2cbf&currStreakLabel=c77dff&background=0d1117"/>
+
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=aaravtasin&label=Profile%20Views&color=4c1d95&labelColor=0f172a&style=for-the-badge"/>
+</p>
