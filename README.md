@@ -62,10 +62,11 @@
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=aaravtasin&theme=midnight-purple&hide_border=true&ring=9d4edd&fire=7b2cbf&currStreakLabel=c77dff&background=0d1117"/>
 
 </p>
-
+<!-- SASUKE PURPLE AURA ANIMATION -->
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=aaravtasin&label=Profile%20Views&color=4c1d95&labelColor=0f172a&style=for-the-badge"/>
-</p>
-<p align="center">
-  <img src="YOUR_GIF_LINK_HERE" width="100%" />
+  <img
+    src="./sasuke.gif"
+    width="100%"
+    alt="Sasuke Purple Cosmic Aura"
+  />
 </p>
