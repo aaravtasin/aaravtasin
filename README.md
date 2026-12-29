@@ -80,11 +80,11 @@
 
 # HOLLOW PURPLE
 
-### 🤌 🔵 🔴 🤌 🤞🏻 🫱🏻 🟣
+### 🫸🏻🔵🔴🫷🏻 🤌🏻🫴🏻⏤͟͟͞͞🟣
 
 ---
 
-> **"Throughout Heaven and Earth,  
+### > **"Throughout Heaven and Earth,  
 > I alone am the honored one."**
 
 ### — Satoru Gojo
