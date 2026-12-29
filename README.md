@@ -70,3 +70,23 @@
 <p align="center">
   <img src="./gojo.gif" width="100%" alt="Gojo Satoru Animation"/>
 </p>
+<div align="center">
+
+# SATORU GOJO
+
+<img src="./gojo-hollow-purple.jpg" width="100%" alt="Satoru Gojo Hollow Purple" />
+
+## 「虚式・茈」
+
+# HOLLOW PURPLE
+
+### 🤌 🔵 🔴 🤌 🤞🏻 🫱🏻 🟣
+
+---
+
+> **"Throughout Heaven and Earth,  
+> I alone am the honored one."**
+
+### — Satoru Gojo
+
+</div>
