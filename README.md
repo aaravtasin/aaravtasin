@@ -84,8 +84,8 @@
 
 ---
 
-### > **"Throughout Heaven and Earth,  
-> I alone am the honored one."**
+### "Throughout Heaven and Earth, 
+### I alone am the honored one"
 
 ### — Satoru Gojo
 
